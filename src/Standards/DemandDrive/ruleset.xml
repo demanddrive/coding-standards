@@ -15,6 +15,9 @@
 	<rule ref="WordPress">
 		<!-- Disable internationalization checks -->
 		<exclude name="WordPress.WP.I18n" />
+		<!-- PSR-4 autoloading needs file names that match the class name -->
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName" />
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase" />
 	</rule>
 
 	<!-- Control Structure Spacing -->
@@ -46,13 +49,5 @@
 	<!-- Disable Universal short ternary rule -->
 	<rule ref="Universal.Operators.DisallowShortTernary">
 		<exclude name="Universal.Operators.DisallowShortTernary"/>
-	</rule>
-
-	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
-		<exclude-pattern>*/tests/*</exclude-pattern>
-	</rule>
-
-	<rule ref="WordPress.Files.FileName.NotHyphenatedLowercase">
-		<exclude-pattern>*/tests/*</exclude-pattern>
 	</rule>
 </ruleset>
